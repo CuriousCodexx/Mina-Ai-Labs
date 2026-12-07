@@ -1,0 +1,18 @@
+[project]
+name = "mina-ceo-agent"
+version = "0.1.0"
+description = "CEO agent for Mina AI Labs: strategy, decisions, department delegation and weekly briefs, powered by Claude."
+requires-python = ">=3.10"
+dependencies = ["anthropic>=2.18"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+mina-ceo = "ceo_agent.cli:main"
+
+[tool.setuptools]
+packages = ["ceo_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
