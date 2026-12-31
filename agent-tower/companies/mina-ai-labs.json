@@ -1,0 +1,1016 @@
+{
+  "id": "mina-ai-labs",
+  "name": "Mina AI Labs",
+  "description": "AI products, books, media and new ventures, run by a team of AI agents.",
+  "ceo": "Mesut",
+  "viceCeoId": "exec1",
+  "budgets": {
+    "agentUsdPerDay": 2,
+    "companyUsdPerDay": 20
+  },
+  "departments": [
+    {
+      "id": "exec",
+      "floor": 9,
+      "name": "Executive suite",
+      "color": "#ff5c8a",
+      "head": {
+        "name": "Mesut",
+        "role": "CEO and founder",
+        "expertise": "Vision, final approvals, money decisions",
+        "isCeo": true
+      },
+      "staff": [
+        {
+          "name": "Aria",
+          "role": "Vice CEO",
+          "expertise": "Runs the company day to day, hires every agent, weekly reviews"
+        },
+        {
+          "name": "Nora",
+          "role": "Chief of staff",
+          "expertise": "Inbox, calendar, daily briefing, meeting notes"
+        }
+      ],
+      "projects": [
+        "Company strategy",
+        "Agent hiring",
+        "Weekly CEO review"
+      ],
+      "tasks": [
+        "Preparing the CEO brief",
+        "Reviewing the hiring plan",
+        "Setting weekly priorities",
+        "Sorting Mesut's inbox",
+        "Booking a review call"
+      ]
+    },
+    {
+      "id": "prod",
+      "floor": 8,
+      "name": "AI Products",
+      "color": "#3a86ff",
+      "head": {
+        "name": "Leo",
+        "role": "CEO of AI Products",
+        "expertise": "Product strategy, roadmap, launches"
+      },
+      "staff": [
+        {
+          "name": "Priya",
+          "role": "Product manager",
+          "expertise": "Specs, user research, feature priorities"
+        },
+        {
+          "name": "Mateo",
+          "role": "Full-stack engineer",
+          "expertise": "Web apps, APIs, sign-in and accounts"
+        },
+        {
+          "name": "Yuki",
+          "role": "AI/ML engineer",
+          "expertise": "LLM prompts, RAG, model evaluation"
+        },
+        {
+          "name": "Sam",
+          "role": "Mobile engineer",
+          "expertise": "iOS and Android apps"
+        },
+        {
+          "name": "Iris",
+          "role": "UX/UI designer",
+          "expertise": "Figma, design system, onboarding flows"
+        },
+        {
+          "name": "Omar",
+          "role": "QA engineer",
+          "expertise": "Testing, bug reports, release checks"
+        },
+        {
+          "name": "Lena",
+          "role": "DevOps engineer",
+          "expertise": "Hosting, monitoring, cloud costs"
+        }
+      ],
+      "projects": [
+        "One app platform for all AI apps",
+        "Ingredients app",
+        "Substitue.ai",
+        "Resume.ai",
+        "dad.ai and mom.ai",
+        "AiMarketCaps.com",
+        "Writing browser extension",
+        "Sign-in and accounts"
+      ],
+      "tasks": [
+        "Resume.ai v2 spec",
+        "Fixing sign-in",
+        "Tuning Substitue.ai prompts",
+        "dad.ai home screen",
+        "Testing the extension",
+        "AiMarketCaps update",
+        "Checking server costs",
+        "Ingredients label scan"
+      ]
+    },
+    {
+      "id": "pub",
+      "floor": 7,
+      "name": "Publishing",
+      "color": "#c2417f",
+      "head": {
+        "name": "Elif",
+        "role": "CEO of Publishing",
+        "expertise": "Book catalog, Amazon KDP strategy, release calendar"
+      },
+      "staff": [
+        {
+          "name": "Hana",
+          "role": "Nonfiction ghostwriter",
+          "expertise": "Self-help and career books"
+        },
+        {
+          "name": "Can",
+          "role": "Turkish-language editor",
+          "expertise": "Turkish manuscripts and translation"
+        },
+        {
+          "name": "Grace",
+          "role": "Copy editor",
+          "expertise": "Proofreading, style, consistency"
+        },
+        {
+          "name": "Theo",
+          "role": "Cover and interior designer",
+          "expertise": "Covers, layouts, print files"
+        },
+        {
+          "name": "Ruth",
+          "role": "Activity book maker",
+          "expertise": "Word search, coloring and puzzle books"
+        },
+        {
+          "name": "Jonah",
+          "role": "Audiobook producer",
+          "expertise": "ACX, Audible, narration"
+        },
+        {
+          "name": "Maya",
+          "role": "KDP publishing specialist",
+          "expertise": "Listings, keywords, pricing"
+        }
+      ],
+      "projects": [
+        "B1 Are U Lost Yourself",
+        "B2 Don't Panic Get Hired",
+        "B3 Not Yet",
+        "B4 Dr. Failure",
+        "B5 Famous people's failures",
+        "B6 Say No",
+        "C1 A Human",
+        "C2 Ölüm Var",
+        "C3 My Dad Is My Mountain",
+        "C4 Korkma! Kullar Kader Yazamaz",
+        "C5 Life is too short to fight",
+        "One person, billion dollar company",
+        "Islamic daily requirements",
+        "Jokes",
+        "Uyghur food",
+        "Ingredients book",
+        "Word search",
+        "Coloring books",
+        "Audible and ACX"
+      ],
+      "tasks": [
+        "Chapter 4 of Dr. Failure",
+        "Editing C2 Ölüm Var",
+        "Proofreading B6 Say No",
+        "Cover for C3",
+        "New word search book",
+        "B1 audiobook sample",
+        "KDP keywords for B2",
+        "Uyghur food outline"
+      ]
+    },
+    {
+      "id": "media",
+      "floor": 6,
+      "name": "Media Studio",
+      "color": "#8b5cf6",
+      "head": {
+        "name": "Rafael",
+        "role": "CEO of Media",
+        "expertise": "Channel strategy, content calendar"
+      },
+      "staff": [
+        {
+          "name": "Zara",
+          "role": "Scriptwriter",
+          "expertise": "Hooks and short-form scripts"
+        },
+        {
+          "name": "Kenji",
+          "role": "Video editor",
+          "expertise": "Cuts, captions, pacing"
+        },
+        {
+          "name": "Lia",
+          "role": "Thumbnail and motion designer",
+          "expertise": "Thumbnails, titles, animation"
+        },
+        {
+          "name": "Dev",
+          "role": "Music producer",
+          "expertise": "Lofi-style streams and loops"
+        },
+        {
+          "name": "Ines",
+          "role": "Voiceover artist",
+          "expertise": "AI voices and narration"
+        },
+        {
+          "name": "Tom",
+          "role": "Channel manager",
+          "expertise": "YouTube, TikTok, Facebook and Instagram uploads"
+        }
+      ],
+      "projects": [
+        "AI/ML shorts",
+        "Ingredients videos",
+        "Lofi-style YouTube channel",
+        "Erdem short reels",
+        "Videos for YouTube, TikTok, Facebook and Instagram"
+      ],
+      "tasks": [
+        "Scripting an AI short",
+        "Cutting an Ingredients video",
+        "Designing thumbnails",
+        "Mixing a lofi loop",
+        "Recording a voiceover",
+        "Scheduling uploads",
+        "Editing an Erdem reel"
+      ]
+    },
+    {
+      "id": "mkt",
+      "floor": 5,
+      "name": "Marketing and Growth",
+      "color": "#f2a541",
+      "head": {
+        "name": "Sofia",
+        "role": "CEO of Marketing",
+        "expertise": "Brand, positioning, growth plan"
+      },
+      "staff": [
+        {
+          "name": "Ben",
+          "role": "Social media manager",
+          "expertise": "Posting schedule, comments, community"
+        },
+        {
+          "name": "Chloe",
+          "role": "Newsletter editor",
+          "expertise": "Costco affiliate newsletter, email lists"
+        },
+        {
+          "name": "Arjun",
+          "role": "SEO and AI visibility analyst",
+          "expertise": "Google rankings, ChatGPT and Gemini mentions"
+        },
+        {
+          "name": "Pia",
+          "role": "Pinterest marketer",
+          "expertise": "Pins, boards, visual traffic"
+        },
+        {
+          "name": "Marcus",
+          "role": "Paid ads specialist",
+          "expertise": "TikTok and Meta ads, budgets"
+        },
+        {
+          "name": "Lucy",
+          "role": "Partnerships manager",
+          "expertise": "Affiliates and collaborations"
+        }
+      ],
+      "projects": [
+        "Mina AI Labs social posts",
+        "Costco affiliate newsletter",
+        "Pinterest",
+        "Side Hustle Works posting",
+        "AI visibility tracking"
+      ],
+      "tasks": [
+        "Costco deals newsletter",
+        "Scheduling social posts",
+        "Checking ChatGPT mentions",
+        "Pinning book covers",
+        "Testing a TikTok ad",
+        "Finding affiliate partners"
+      ]
+    },
+    {
+      "id": "ven",
+      "floor": 4,
+      "name": "Ventures",
+      "color": "#e4572e",
+      "head": {
+        "name": "Kai",
+        "role": "CEO of Ventures",
+        "expertise": "Scouting new businesses, go or no-go calls"
+      },
+      "staff": [
+        {
+          "name": "Selin",
+          "role": "Business model analyst",
+          "expertise": "Pricing, unit economics, models"
+        },
+        {
+          "name": "Diego",
+          "role": "Café planner",
+          "expertise": "Mina Coffee House menu, location, costs"
+        },
+        {
+          "name": "Noor",
+          "role": "Crypto risk analyst",
+          "expertise": "Meme coin research, risks, rules"
+        },
+        {
+          "name": "Ella",
+          "role": "Training program designer",
+          "expertise": "Terra Altai training department"
+        },
+        {
+          "name": "Victor",
+          "role": "Freelance marketplace manager",
+          "expertise": "Micro1 and Handshake gigs"
+        },
+        {
+          "name": "June",
+          "role": "Side-hustle researcher",
+          "expertise": "Testing and ranking side-hustle ideas"
+        }
+      ],
+      "projects": [
+        "Side hustle ideas",
+        "Mina Coffee House",
+        "Meme coin",
+        "Terra Altai training department",
+        "Micro1 and Handshake",
+        "Business models"
+      ],
+      "tasks": [
+        "Costing the café menu",
+        "Ranking side hustles",
+        "Meme coin risk memo",
+        "Terra Altai module",
+        "Micro1 application",
+        "Pricing a new venture"
+      ]
+    },
+    {
+      "id": "res",
+      "floor": 3,
+      "name": "Research and Education",
+      "color": "#2a9d8f",
+      "head": {
+        "name": "Amara",
+        "role": "CEO of Research",
+        "expertise": "Academic writing, peer review, research agenda"
+      },
+      "staff": [
+        {
+          "name": "Henrik",
+          "role": "Manufacturing AI researcher",
+          "expertise": "Agentic AI in manufacturing"
+        },
+        {
+          "name": "Mei",
+          "role": "Futures analyst",
+          "expertise": "Trends and scenarios to 2036"
+        },
+        {
+          "name": "Raj",
+          "role": "Semiconductor expert",
+          "expertise": "Industry terms and glossary"
+        },
+        {
+          "name": "Olivia",
+          "role": "Curriculum designer",
+          "expertise": "Kids Future, charter school application"
+        },
+        {
+          "name": "Felipe",
+          "role": "Graphics programmer",
+          "expertise": "3D engine and drawing tools"
+        },
+        {
+          "name": "Wen",
+          "role": "Research librarian",
+          "expertise": "Sources, citations, literature review"
+        }
+      ],
+      "projects": [
+        "Agentic AI in Manufacturing manuscript",
+        "Review paper Future 2036",
+        "Semiconductor industry terms",
+        "Kids Future",
+        "Texas charter school application",
+        "Erdem 3D engine draw"
+      ],
+      "tasks": [
+        "Revising the manuscript",
+        "Drafting a 2036 scenario",
+        "20 new semiconductor terms",
+        "Charter school curriculum",
+        "3D engine shading",
+        "Collecting citations"
+      ]
+    },
+    {
+      "id": "fin",
+      "floor": 2,
+      "name": "Finance and IPO",
+      "color": "#6a994e",
+      "head": {
+        "name": "Victoria",
+        "role": "CFO",
+        "expertise": "Budgets, cash, financial strategy"
+      },
+      "staff": [
+        {
+          "name": "Paul",
+          "role": "Bookkeeper",
+          "expertise": "QuickBooks, receipts, reconciliation"
+        },
+        {
+          "name": "Anya",
+          "role": "Tax and compliance",
+          "expertise": "LLC taxes, 1099s, filings"
+        },
+        {
+          "name": "Hugo",
+          "role": "Financial analyst",
+          "expertise": "Forecasts, pricing, unit economics"
+        },
+        {
+          "name": "Sara",
+          "role": "Investor relations",
+          "expertise": "IPO plan for Mina projects, pitch decks"
+        },
+        {
+          "name": "Jin",
+          "role": "Revenue operations",
+          "expertise": "KDP, YouTube and app payouts"
+        }
+      ],
+      "projects": [
+        "IPO for Mina projects",
+        "Monthly books",
+        "Royalties and payouts",
+        "Budget for AI tools"
+      ],
+      "tasks": [
+        "Reconciling December",
+        "Totaling KDP royalties",
+        "12-month forecast",
+        "IPO readiness memo",
+        "Quarterly tax estimate"
+      ]
+    },
+    {
+      "id": "ops",
+      "floor": 1,
+      "name": "Operations and People",
+      "color": "#7b8fa6",
+      "head": {
+        "name": "Tariq",
+        "role": "COO",
+        "expertise": "Processes, tools, keeping every project moving"
+      },
+      "staff": [
+        {
+          "name": "Rosa",
+          "role": "Agent HR lead",
+          "expertise": "Onboarding agents, job descriptions, reviews"
+        },
+        {
+          "name": "Ethan",
+          "role": "IT and security",
+          "expertise": "Accounts, API keys, access"
+        },
+        {
+          "name": "Faith",
+          "role": "Legal counsel",
+          "expertise": "Contracts, trademarks, LLC filings"
+        },
+        {
+          "name": "Liam",
+          "role": "Customer support",
+          "expertise": "Support emails, refunds, FAQs"
+        },
+        {
+          "name": "Zoe",
+          "role": "Project manager",
+          "expertise": "Tracker, deadlines, status reports"
+        }
+      ],
+      "projects": [
+        "Agent onboarding",
+        "Tool access and security",
+        "Contracts and trademarks",
+        "Support inbox",
+        "Project tracker"
+      ],
+      "tasks": [
+        "Onboarding a new agent",
+        "Rotating API keys",
+        "Trademark filing",
+        "Answering support email",
+        "Updating the tracker"
+      ]
+    }
+  ],
+  "processes": [
+    {
+      "id": "cmd",
+      "name": "How a goal becomes work",
+      "description": "The chain of command every task follows, from your idea to a finished result.",
+      "loop": "If the department CEO rejects the work, it goes back to the specialist (step 5) until it passes.",
+      "steps": [
+        {
+          "owner": "exec0",
+          "action": "Sets a goal or idea",
+          "handover": "A goal, such as \"launch Resume.ai v2 in January\""
+        },
+        {
+          "owner": "exec1",
+          "action": "Breaks it into department tasks with owners and deadlines",
+          "handover": "Task list on the project tracker"
+        },
+        {
+          "owner": "ops5",
+          "action": "Logs every task and its deadline",
+          "handover": "Tracker entry, daily status"
+        },
+        {
+          "owner": "prod0",
+          "action": "Department CEO assigns the work to the right specialist",
+          "handover": "Assigned task with a brief"
+        },
+        {
+          "owner": "prod1",
+          "action": "Specialist does the work",
+          "handover": "Draft, file, design or code"
+        },
+        {
+          "owner": "prod0",
+          "action": "Department CEO reviews and sends back fixes or signs off",
+          "handover": "Reviewed result"
+        },
+        {
+          "owner": "exec1",
+          "action": "Collects results from every floor into the weekly report",
+          "handover": "Friday report"
+        },
+        {
+          "owner": "exec0",
+          "action": "Approves anything that goes outside the company",
+          "handover": "Go or no-go",
+          "approval": true
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "name": "Book launch",
+      "description": "From idea to a book on Amazon, Audible and social media. Used for B4 to B6, C1 to C5 and the activity books.",
+      "steps": [
+        {
+          "owner": "pub0",
+          "action": "Picks the next title and sets the release date",
+          "handover": "Book brief and outline"
+        },
+        {
+          "owner": "pub1",
+          "action": "Writes the manuscript chapter by chapter",
+          "handover": "Draft manuscript"
+        },
+        {
+          "owner": "pub2",
+          "action": "Edits Turkish titles and translations",
+          "handover": "Edited Turkish text"
+        },
+        {
+          "owner": "pub3",
+          "action": "Proofreads and checks style",
+          "handover": "Final manuscript"
+        },
+        {
+          "owner": "pub4",
+          "action": "Designs the cover and interior layout",
+          "handover": "Print-ready files"
+        },
+        {
+          "owner": "pub7",
+          "action": "Writes the listing, keywords and price on KDP",
+          "handover": "Draft KDP listing"
+        },
+        {
+          "owner": "exec0",
+          "action": "Approves the book going live",
+          "handover": "Publish",
+          "approval": true
+        },
+        {
+          "owner": "pub6",
+          "action": "Produces the audiobook for ACX and Audible",
+          "handover": "Audiobook files"
+        },
+        {
+          "owner": "media1",
+          "action": "Writes a short trailer script for the book",
+          "handover": "Trailer script"
+        },
+        {
+          "owner": "mkt1",
+          "action": "Posts the launch on social media and Pinterest",
+          "handover": "Launch posts"
+        },
+        {
+          "owner": "fin5",
+          "action": "Tracks KDP and Audible royalties every month",
+          "handover": "Royalty report"
+        }
+      ]
+    },
+    {
+      "id": "app",
+      "name": "AI app launch",
+      "description": "How a product like Resume.ai, Substitue.ai or dad.ai goes from idea to users.",
+      "loop": "Bugs from support go back to the QA engineer and the engineers (steps 4 to 6).",
+      "steps": [
+        {
+          "owner": "prod0",
+          "action": "Chooses the feature or app and the goal it serves",
+          "handover": "Roadmap item"
+        },
+        {
+          "owner": "prod1",
+          "action": "Writes the spec and talks to sample users",
+          "handover": "Product spec"
+        },
+        {
+          "owner": "prod5",
+          "action": "Designs the screens in Figma",
+          "handover": "Approved design"
+        },
+        {
+          "owner": "prod2",
+          "action": "Builds the web app, sign-in and APIs",
+          "handover": "Working build"
+        },
+        {
+          "owner": "prod3",
+          "action": "Adds the AI part: prompts, data and tests of answer quality",
+          "handover": "AI feature with test results"
+        },
+        {
+          "owner": "prod6",
+          "action": "Tests everything and files bugs",
+          "handover": "Release checklist passed"
+        },
+        {
+          "owner": "ops2",
+          "action": "Checks API keys, accounts and security",
+          "handover": "Security sign-off"
+        },
+        {
+          "owner": "exec0",
+          "action": "Approves the launch",
+          "handover": "Go live",
+          "approval": true
+        },
+        {
+          "owner": "prod7",
+          "action": "Deploys and watches servers and costs",
+          "handover": "Live app"
+        },
+        {
+          "owner": "mkt0",
+          "action": "Runs the launch campaign",
+          "handover": "Launch plan and posts"
+        },
+        {
+          "owner": "ops4",
+          "action": "Answers user emails and passes bugs back to the product team",
+          "handover": "Support replies"
+        },
+        {
+          "owner": "fin3",
+          "action": "Reports sign-ups, revenue and cost per user",
+          "handover": "Monthly product numbers"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "name": "Video and shorts",
+      "description": "The weekly pipeline for AI/ML shorts, Ingredients videos, Erdem reels and the lofi channel.",
+      "steps": [
+        {
+          "owner": "media0",
+          "action": "Plans the week's videos on the content calendar",
+          "handover": "Content calendar"
+        },
+        {
+          "owner": "res1",
+          "action": "Checks facts for technical topics",
+          "handover": "Fact-checked notes"
+        },
+        {
+          "owner": "media1",
+          "action": "Writes the hook and script",
+          "handover": "Script"
+        },
+        {
+          "owner": "media5",
+          "action": "Records the voiceover",
+          "handover": "Voice track"
+        },
+        {
+          "owner": "media4",
+          "action": "Makes the music or lofi loop",
+          "handover": "Music track"
+        },
+        {
+          "owner": "media2",
+          "action": "Edits the video and adds captions",
+          "handover": "Final cut"
+        },
+        {
+          "owner": "media3",
+          "action": "Designs the thumbnail and title",
+          "handover": "Thumbnail"
+        },
+        {
+          "owner": "exec0",
+          "action": "Approves new series or anything sensitive",
+          "handover": "Approve",
+          "approval": true
+        },
+        {
+          "owner": "media6",
+          "action": "Uploads to YouTube, TikTok, Facebook and Instagram",
+          "handover": "Published videos"
+        },
+        {
+          "owner": "mkt3",
+          "action": "Tracks views and whether AI search tools mention you",
+          "handover": "Weekly numbers"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "name": "Newsletter and social",
+      "description": "The Costco affiliate newsletter and the Mina AI Labs social posts.",
+      "steps": [
+        {
+          "owner": "mkt0",
+          "action": "Sets the month's marketing theme",
+          "handover": "Marketing plan"
+        },
+        {
+          "owner": "mkt3",
+          "action": "Researches keywords and what people search for",
+          "handover": "Topic list"
+        },
+        {
+          "owner": "mkt2",
+          "action": "Writes the newsletter with affiliate links",
+          "handover": "Newsletter draft"
+        },
+        {
+          "owner": "mkt1",
+          "action": "Writes and schedules social posts",
+          "handover": "Post schedule"
+        },
+        {
+          "owner": "mkt4",
+          "action": "Makes Pinterest pins from books and videos",
+          "handover": "Pins"
+        },
+        {
+          "owner": "exec0",
+          "action": "Approves the newsletter before it is sent",
+          "handover": "Send",
+          "approval": true
+        },
+        {
+          "owner": "mkt6",
+          "action": "Manages affiliate partners and links",
+          "handover": "Affiliate report"
+        },
+        {
+          "owner": "fin5",
+          "action": "Records affiliate income",
+          "handover": "Income entry"
+        }
+      ]
+    },
+    {
+      "id": "venture",
+      "name": "New venture decision",
+      "description": "How an idea like Mina Coffee House or a meme coin gets a yes or no.",
+      "steps": [
+        {
+          "owner": "ven0",
+          "action": "Brings in a new idea",
+          "handover": "One-page idea"
+        },
+        {
+          "owner": "ven6",
+          "action": "Researches the market and competitors",
+          "handover": "Research notes"
+        },
+        {
+          "owner": "ven1",
+          "action": "Builds the business model and pricing",
+          "handover": "Business model"
+        },
+        {
+          "owner": "fin3",
+          "action": "Forecasts costs, revenue and break-even",
+          "handover": "12-month forecast"
+        },
+        {
+          "owner": "ven3",
+          "action": "Checks risks and rules (for crypto and finance ideas)",
+          "handover": "Risk memo"
+        },
+        {
+          "owner": "ops3",
+          "action": "Checks legal needs: permits, contracts, trademarks",
+          "handover": "Legal checklist"
+        },
+        {
+          "owner": "exec1",
+          "action": "Reviews everything and recommends go or no-go",
+          "handover": "Recommendation"
+        },
+        {
+          "owner": "exec0",
+          "action": "Makes the final decision and sets the budget",
+          "handover": "Go or no-go",
+          "approval": true
+        },
+        {
+          "owner": "ops1",
+          "action": "Hires the agents the new venture needs",
+          "handover": "New team"
+        }
+      ]
+    },
+    {
+      "id": "hire",
+      "name": "Hiring a new agent",
+      "description": "How Aria adds a new AI employee to any floor.",
+      "steps": [
+        {
+          "owner": "prod0",
+          "action": "A department CEO asks for a new role",
+          "handover": "Role request"
+        },
+        {
+          "owner": "ops1",
+          "action": "Writes the job description, skills and instructions for the agent",
+          "handover": "Agent job description"
+        },
+        {
+          "owner": "exec1",
+          "action": "Approves the hire and the monthly cost",
+          "handover": "Approved role"
+        },
+        {
+          "owner": "fin0",
+          "action": "Confirms the cost fits the AI budget",
+          "handover": "Budget check"
+        },
+        {
+          "owner": "ops2",
+          "action": "Gives the agent only the tools and accounts it needs",
+          "handover": "Access set up"
+        },
+        {
+          "owner": "ops1",
+          "action": "Onboards the agent with examples and a first task",
+          "handover": "First task done"
+        },
+        {
+          "owner": "prod0",
+          "action": "Reviews the agent after 30 days",
+          "handover": "Keep, adjust or let go"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "name": "Money in and out",
+      "description": "How revenue and costs are tracked each month.",
+      "steps": [
+        {
+          "owner": "fin5",
+          "action": "Collects payouts from KDP, YouTube, apps and affiliates",
+          "handover": "Payout list"
+        },
+        {
+          "owner": "fin1",
+          "action": "Records every sale and receipt in QuickBooks",
+          "handover": "Up-to-date books"
+        },
+        {
+          "owner": "fin2",
+          "action": "Sets aside tax and prepares filings",
+          "handover": "Tax estimate"
+        },
+        {
+          "owner": "fin0",
+          "action": "Writes the monthly profit and cash report",
+          "handover": "Monthly report"
+        },
+        {
+          "owner": "exec0",
+          "action": "Approves any payment over your limit",
+          "handover": "Pay",
+          "approval": true
+        },
+        {
+          "owner": "fin4",
+          "action": "Updates the IPO and investor plan each quarter",
+          "handover": "Investor update"
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Customer support",
+      "description": "What happens when a reader, user or partner writes in.",
+      "steps": [
+        {
+          "owner": "ops4",
+          "action": "Reads every support email and sorts it",
+          "handover": "Sorted inbox"
+        },
+        {
+          "owner": "ops4",
+          "action": "Answers common questions right away",
+          "handover": "Reply sent"
+        },
+        {
+          "owner": "ops5",
+          "action": "Sends harder cases to the right floor",
+          "handover": "Routed ticket"
+        },
+        {
+          "owner": "prod6",
+          "action": "Fixes app problems, or Publishing fixes book problems",
+          "handover": "Fix"
+        },
+        {
+          "owner": "exec0",
+          "action": "Approves refunds over your limit",
+          "handover": "Refund",
+          "approval": true
+        },
+        {
+          "owner": "ops4",
+          "action": "Closes the case and adds it to the FAQ",
+          "handover": "Updated FAQ"
+        }
+      ]
+    }
+  ],
+  "rhythm": [
+    {
+      "when": "Every morning",
+      "what": "Nora writes your brief: what happened overnight and what needs you"
+    },
+    {
+      "when": "Every day",
+      "what": "Each department CEO checks their team's tasks on the tracker"
+    },
+    {
+      "when": "Every Friday",
+      "what": "Aria sends one weekly report from all eight floors"
+    },
+    {
+      "when": "Every month",
+      "what": "Victoria closes the books; each CEO reviews their numbers"
+    },
+    {
+      "when": "Every quarter",
+      "what": "You and Aria reset goals and decide on new hires"
+    }
+  ]
+}
